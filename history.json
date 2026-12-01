@@ -2198,5 +2198,16 @@
     "source_name": "Wikimedia Commons",
     "source_url": "https://commons.wikimedia.org/wiki/File:Ursa_Major_constellation_-_Johannes_Hevelius_-_1690.jpg",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Ursa_Major_constellation_-_Johannes_Hevelius_-_1690.jpg/1920px-Ursa_Major_constellation_-_Johannes_Hevelius_-_1690.jpg"
+  },
+  {
+    "date": "2026-12-01",
+    "mood": "restless",
+    "format": "Music",
+    "title": "Mingus Ah Um",
+    "creator": "Charles Mingus",
+    "year": 1959,
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Mingus_Ah_Um",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Charles_Mingus_1976.jpg"
   }
 ]
