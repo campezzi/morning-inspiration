@@ -2209,5 +2209,16 @@
     "source_name": "Wikipedia",
     "source_url": "https://en.wikipedia.org/wiki/Mingus_Ah_Um",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Charles_Mingus_1976.jpg"
+  },
+  {
+    "date": "2026-12-03",
+    "mood": "wry",
+    "format": "Comedy",
+    "title": "Beyond the Fringe",
+    "creator": "Alan Bennett, Peter Cook, Jonathan Miller & Dudley Moore",
+    "year": 1960,
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Beyond_the_Fringe",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Beyond_the_Fringe_original_cast.JPG"
   }
 ]
