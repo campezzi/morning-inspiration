@@ -2297,5 +2297,16 @@
     "source_name": "Wikimedia Commons",
     "source_url": "https://commons.wikimedia.org/wiki/File:MarsSunset.jpg",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/MarsSunset.jpg"
+  },
+  {
+    "date": "2026-12-11",
+    "mood": "wry",
+    "format": "History",
+    "title": "The Cadaver Synod (Pope Formosus and Stephen VI)",
+    "creator": "Jean-Paul Laurens",
+    "year": 1870,
+    "source_name": "Wikipedia: Cadaver Synod",
+    "source_url": "https://en.wikipedia.org/wiki/Cadaver_Synod",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg"
   }
 ]
