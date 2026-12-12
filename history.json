@@ -2308,5 +2308,16 @@
     "source_name": "Wikipedia: Cadaver Synod",
     "source_url": "https://en.wikipedia.org/wiki/Cadaver_Synod",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg"
+  },
+  {
+    "date": "2026-12-12",
+    "mood": "bold",
+    "format": "Aviation",
+    "title": "XB-70A Valkyrie",
+    "creator": "North American Aviation",
+    "year": 1964,
+    "source_name": "National Museum of the U.S. Air Force",
+    "source_url": "https://en.wikipedia.org/wiki/North_American_XB-70_Valkyrie",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/United_States_Air_Force_-_North_American_XB-70A_Valkyrie_bomber_18.jpg/1920px-United_States_Air_Force_-_North_American_XB-70A_Valkyrie_bomber_18.jpg"
   }
 ]
