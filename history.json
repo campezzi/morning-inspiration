@@ -2374,5 +2374,16 @@
     "source_name": "Project Gutenberg",
     "source_url": "https://www.gutenberg.org/ebooks/972",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Abierce.jpg"
+  },
+  {
+    "date": "2026-12-19",
+    "mood": "uncanny",
+    "format": "Imagined Worlds",
+    "title": "The Smoking Fire",
+    "creator": "Giovanni Battista Piranesi",
+    "year": 1761,
+    "source_name": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Piranesi_-_Le_Carceri_d%27Invenzione_-_Second_Edition_-_1761_-_06_-_The_Smoking_Fire.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Giovanni_Battista_Piranesi_-_Le_Carceri_d%27Invenzione_-_Second_Edition_-_1761_-_06_-_The_Smoking_Fire.jpg"
   }
 ]
