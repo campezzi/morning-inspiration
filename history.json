@@ -2418,5 +2418,16 @@
     "source_name": "Wikimedia Commons",
     "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_917-20_front-left_Porsche_Museum.jpg",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Porsche_917-20_front-left_Porsche_Museum.jpg"
+  },
+  {
+    "date": "2026-12-23",
+    "mood": "melancholic",
+    "format": "Space",
+    "title": "In Saturn’s Shadow",
+    "creator": "NASA/JPL-Caltech/Space Science Institute (Cassini)",
+    "year": 2006,
+    "source_name": "NASA Photojournal",
+    "source_url": "https://science.nasa.gov/photojournal/in-saturns-shadow/",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Saturn_eclipse_exaggerated.jpg"
   }
 ]
