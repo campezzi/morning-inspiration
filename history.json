@@ -2429,5 +2429,16 @@
     "source_name": "NASA Photojournal",
     "source_url": "https://science.nasa.gov/photojournal/in-saturns-shadow/",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Saturn_eclipse_exaggerated.jpg"
+  },
+  {
+    "date": "2026-12-24",
+    "mood": "wry",
+    "format": "Cartography",
+    "title": "Septentrionalium Terrarum Descriptio",
+    "creator": "Gerardus Mercator",
+    "year": 1595,
+    "source_name": "Wikimedia Commons (Bibliothèque de l’Université Laval)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Septentrionalium_terrarum_descriptio_11-c.170-1595-r.png",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Septentrionalium_terrarum_descriptio_11-c.170-1595-r.png/1920px-Septentrionalium_terrarum_descriptio_11-c.170-1595-r.png"
   }
 ]
