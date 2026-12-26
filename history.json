@@ -2462,5 +2462,16 @@
     "source_name": "Wikimedia Commons",
     "source_url": "https://commons.wikimedia.org/wiki/File:Klinger3.jpg",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Klinger3.jpg"
+  },
+  {
+    "date": "2026-12-27",
+    "mood": "restless",
+    "format": "Music",
+    "title": "Tago Mago",
+    "creator": "Can",
+    "year": 1971,
+    "source_name": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Tago_Mago",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/8/8e/Can_-_Tago_Mago.jpg"
   }
 ]
