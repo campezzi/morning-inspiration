@@ -2473,5 +2473,16 @@
     "source_name": "Wikipedia",
     "source_url": "https://en.wikipedia.org/wiki/Tago_Mago",
     "image_url": "https://upload.wikimedia.org/wikipedia/en/8/8e/Can_-_Tago_Mago.jpg"
+  },
+  {
+    "date": "2026-12-28",
+    "mood": "contemplative",
+    "format": "Painting",
+    "title": "A Corner of the Artist’s Room in Paris",
+    "creator": "Gwen John",
+    "year": 1907,
+    "source_name": "National Museum Wales (via Wikimedia Commons)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gwen_John_-_A_corner_of_the_artist%27s_room_in_Paris,_NMW_A_3397.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Gwen_John_-_A_corner_of_the_artist%27s_room_in_Paris%2C_NMW_A_3397.jpg"
   }
 ]
