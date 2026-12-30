@@ -2495,5 +2495,16 @@
     "source_name": "Wikipedia",
     "source_url": "https://en.wikipedia.org/wiki/Winter,_Fifth_Avenue",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Alfred_Stieglitz_Winter_Fifth_Avenue_1892.jpg"
+  },
+  {
+    "date": "2026-12-30",
+    "mood": "bold",
+    "format": "Passage",
+    "title": "The Quarter-Deck",
+    "creator": "Herman Melville",
+    "year": 1851,
+    "source_name": "Project Gutenberg",
+    "source_url": "https://www.gutenberg.org/ebooks/2701",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Moby_Dick_final_chase.jpg"
   }
 ]
