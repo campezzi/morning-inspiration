@@ -2506,5 +2506,16 @@
     "source_name": "Project Gutenberg",
     "source_url": "https://www.gutenberg.org/ebooks/2701",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Moby_Dick_final_chase.jpg"
+  },
+  {
+    "date": "2026-12-31",
+    "mood": "playful",
+    "format": "Comic",
+    "title": "Histoire de M. Jabot: The Galop",
+    "creator": "Rodolphe Töpffer",
+    "year": 1833,
+    "source_name": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jabot_p_11.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Jabot_p_11.jpg"
   }
 ]
