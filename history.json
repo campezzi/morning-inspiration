@@ -2517,5 +2517,16 @@
     "source_name": "Wikimedia Commons",
     "source_url": "https://commons.wikimedia.org/wiki/File:Jabot_p_11.jpg",
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Jabot_p_11.jpg"
+  },
+  {
+    "date": "2027-01-01",
+    "mood": "uncanny",
+    "format": "Painting",
+    "title": "The Cyclops",
+    "creator": "Odilon Redon",
+    "year": 1914,
+    "source_name": "Kröller-Müller Museum, via Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/The_Cyclops_(Redon)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Odilon_Redon_-_The_Cyclops%2C_c._1914.jpg"
   }
 ]
